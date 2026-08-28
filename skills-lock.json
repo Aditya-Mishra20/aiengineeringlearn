@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "skills": {
+    "check-understanding": {
+      "source": "rohitg00/ai-engineering-from-scratch",
+      "sourceType": "github",
+      "skillPath": "skills/check-understanding/SKILL.md",
+      "computedHash": "7c274734fb6adf0406fc308b1649c0bf9f2f57e6f0fc23d02c34ec5aebfb53a5"
+    },
+    "claude-certification": {
+      "source": "rohitg00/ai-engineering-from-scratch",
+      "sourceType": "github",
+      "skillPath": "skills/claude-certification/SKILL.md",
+      "computedHash": "317b6617e740e4c62807b1e4501a7e5210a7e8ae91026cbe720111a0a6723211"
+    },
+    "course-guide": {
+      "source": "rohitg00/ai-engineering-from-scratch",
+      "sourceType": "github",
+      "skillPath": "skills/course-guide/SKILL.md",
+      "computedHash": "1e2e85d4cc313c9be5c32f5b0d70c4d1f72fa040bff2e93309657e2c4516a75d"
+    },
+    "find-your-level": {
+      "source": "rohitg00/ai-engineering-from-scratch",
+      "sourceType": "github",
+      "skillPath": "skills/find-your-level/SKILL.md",
+      "computedHash": "94ed86d385b60803bd039233af69f42c24b466bb8252c9beabc61348059c2c4b"
+    },
+    "learn": {
+      "source": "rohitg00/ai-engineering-from-scratch",
+      "sourceType": "github",
+      "skillPath": "skills/learn/SKILL.md",
+      "computedHash": "151a62b3a950fb117007847233e39bfcb5c0abc040629c2fc16d217376431ed2"
+    },
+    "learn-agent-skills": {
+      "source": "rohitg00/ai-engineering-from-scratch",
+      "sourceType": "github",
+      "skillPath": "skills/learn-agent-skills/SKILL.md",
+      "computedHash": "12e83fcceeca04ab89534e08d93598ceb3784888c26fc4bafa65519d127b4c2c"
+    },
+    "learn-mcp": {
+      "source": "rohitg00/ai-engineering-from-scratch",
+      "sourceType": "github",
+      "skillPath": "skills/learn-mcp/SKILL.md",
+      "computedHash": "fb7be7627735f67b8b424e1d4b4d0f5dc8786d9091a258aa3448c62c1ed07849"
+    },
+    "start-learning": {
+      "source": "rohitg00/ai-engineering-from-scratch",
+      "sourceType": "github",
+      "skillPath": "skills/start-learning/SKILL.md",
+      "computedHash": "338f52750e05fb7da508289caa87e8971a5a902c9f3b4b3a4ea8987cd0ae11b8"
+    }
+  }
+}
